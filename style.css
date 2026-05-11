@@ -1,0 +1,199 @@
+body{
+    margin:0;
+    padding:0;
+    width:100%;
+    height:100%;
+    background-image:url('/bg.jpg');
+    background-position:center;
+    background-size:cover;
+}
+.container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+}
+.app{
+    height:531px;
+    border: dashed white 2px;
+    padding:10px;
+    border-radius:10px;
+    width:20%;
+    background:#018cd7d0;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    position:relative;
+}
+
+.app .head{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    gap:20px;
+    width:100%;
+}
+.app .head #search{
+    padding:15px;
+    border-radius:17px;
+    outline:none;
+    width:95%;
+    border:solid #000000a8 1px;
+    font-size:16px;
+    border:none;
+    background:#ffffff2d;
+}
+.app .head #search::placeholder{
+    font-size:19px;
+    color:#000000a8;
+}
+.app .head #submit{
+    border:none;
+    background:none;
+    padding:10px;
+    font-size:16px;
+    transition:all 0.5s;
+    cursor:pointer;
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    border-radius:20px;
+    color:white;
+}
+.app .head #submit:hover{
+    background:#ffffff;
+}
+
+/*conntent*/
+
+.content{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#0066ff;
+    font-size:19px;
+    display:flex;
+    flex-direction:column-reverse;
+    align-items:center;
+    justify-content:center;
+    line-height:31px;
+    margin-top:20px;
+}
+.content div{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    align-items:center;
+    color:black;
+}
+.content .date{
+    font-size:21px;
+    width:fit-content;
+}
+.content .date p{
+    font-family:monospace;
+}
+.cludes{
+    margin-top:20px;
+    flex-direction:row-reverse;
+    justify-content:center;
+    align-items:center;
+}
+.p{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    width:90px;
+    font-family:sans-serif;
+    line-height:40px;
+    color:white;
+    font-size:25px;
+}
+.content div .location{
+    display:flex;
+    flex-direction:row-reverse;
+    width:fit-content;
+    width:120px;
+}
+.content div .location img{
+    width:30px;
+}
+/*end*/
+.end{
+    margin-top:30px;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+}
+.end .img-end{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+}
+.end .img-end img{
+    width:50px;
+}
+.end .img-end span{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:19px;
+    color:white;
+}
+/*footer*/
+.footer{
+    width:95%;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-around;
+    position:absolute;
+    bottom:20px;
+}
+.footer .A1 img,
+.footer .A2 img,
+.footer .A3 img,
+.footer .A4 img{
+    width:50px;
+}
+.footer .A1 p,
+.footer .A2 p,
+.footer .A3 p,
+.footer .A4 p{
+    color:black;
+    font-size:21px;   
+}
+.footer .A1,
+.footer .A2,
+.footer .A3,
+.footer .A4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#img-found{
+     width:100px;
+}
+p{
+    color:black;
+    font-size:22px;
+    font-family:sans-serif;
+}
+@media(min-width:300px) and (max-width:500px){
+    .container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+.container .app{
+     width:70%;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+     
+}
+}
